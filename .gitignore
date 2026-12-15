@@ -1,0 +1,20 @@
+# Vivado generated output
+**/.Xil/
+**/*.jou
+**/*.log
+**/*.str
+**/*.cache/
+**/*.runs/
+**/*.sim/
+**/*.hw/
+**/*.ip_user_files/
+**/*.wdb
+**/*.vcd
+**/*.bit
+**/*.ltx
+
+# Vitis generated output
+**/.metadata/
+**/Debug/
+**/Release/
+**/build/

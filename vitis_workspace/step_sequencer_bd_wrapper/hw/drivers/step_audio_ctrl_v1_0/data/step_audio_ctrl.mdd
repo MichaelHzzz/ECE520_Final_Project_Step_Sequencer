@@ -1,0 +1,10 @@
+
+
+OPTION psf_version = 2.1;
+
+BEGIN DRIVER step_audio_ctrl
+	OPTION supported_peripherals = (step_audio_ctrl);
+	OPTION copyfiles = all;
+	OPTION VERSION = 1.0;
+	OPTION NAME = step_audio_ctrl;
+END DRIVER
